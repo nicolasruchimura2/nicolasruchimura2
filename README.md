@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently improving my Python and Java.
 
-- 👨‍💻 All of my projects are available at [https://nicolasruchimura2.github.io/portfolio/](https://nicolasruchimura2.github.io/portfolio/)
+- 👨‍💻 All of my projects are available at [my portfolio](https://portfolio.nicolasrosselliuchimura.workers.dev/)
 
 - 📫 How to reach me **nicolasruchimura@gmail.com**
 
