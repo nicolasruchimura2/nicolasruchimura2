@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [my portfolio](https://nicolasruchimura.me/)
 
-- 📫 How to reach me **nicolasruchimura@gmail.com**
+- 📫 How to reach me **nicolas.dev@nicolasruchimura.me**
 
 - I am still using GitHub for academic projects and study
 
